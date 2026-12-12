@@ -30,7 +30,7 @@ Download a prebuilt archive for macOS, Linux, or Windows from
 `git-spdx` binary on your `PATH`. The binary name also makes `git spdx`
 available.
 
-To build from source with Go 1.26:
+To build from source:
 
 ```bash
 git clone https://github.com/git-pkgs/git-spdx.git
